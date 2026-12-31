@@ -5,7 +5,7 @@ Loja estática com catálogo de brindes, busca, filtros, ordenação e sacola pe
 ## Executar localmente
 
 ```sh
-npm run dev
+npm run dever
 ```
 
 Acesse http://localhost:8000. Requer Python 3. Abra via servidor HTTP: o catálogo usa `fetch` e módulos JavaScript, que não funcionam corretamente com `file://`.
